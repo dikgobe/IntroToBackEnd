@@ -1,0 +1,20 @@
+{
+  "name": "y",
+  "version": "1.0.0",
+  "description": "introduction to nodejs",
+  "homepage": "https://github.com/dikgobe/IntroToBackEnd#readme",
+  "bugs": {
+    "url": "https://github.com/dikgobe/IntroToBackEnd/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dikgobe/IntroToBackEnd.git"
+  },
+  "license": "ISC",
+  "author": "dikgobejames",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
